@@ -1,0 +1,3 @@
+User-agent:*
+Allow:/
+Sitemap: https://username19500.github.io/Jovan JovanovicVD2026/sitemap.xml
