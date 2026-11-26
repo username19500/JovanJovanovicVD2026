@@ -2,25 +2,90 @@
 <html lang="sr">
 <head>
 <meta charset="UTF-8">
-<title>Taxi NS - Galerija</title>
-<link rel="icon" href="../slike/logo.png" type="image/svg+xml">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Taxi NS - Galerija taxi vozila u Novom Sadu</title>
+<meta name="description" content="Galerija vozila i osoblja Taxi NS u Novom Sadu. Siguran i udoban taxi prevoz.">
+<meta name="keywords" content="taxi novi sad, taxi ns, galerija taxi vozila, taxi prevoz">
+<meta name="author" content="Jovan Jovanovic">
+<link rel="icon" href="../slike/logo.png" type="image/png">
+<style>
+* { box-sizing: border-box; }
+body {
+font-family: Arial, sans-serif;
+max-width: 960px;
+margin: 0 auto;
+padding: 20px;
+line-height: 1.6;
+color: #1f2937;
+background-color: #f4f6f9;
+}
+header, main, footer {
+background: #ffffff;
+padding: 20px;
+border-radius: 10px;
+margin-bottom: 20px;
+}
+header {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 15px;
+}
+nav {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+}
+nav a {
+text-decoration: none;
+color: #0f4c81;
+font-weight: bold;
+}
+nav a:hover, nav a:focus {
+text-decoration: underline;
+}
+img {
+max-width: 100%;
+height: auto;
+display: block;
+margin-top: 12px;
+border-radius: 8px;
+}
+footer {
+text-align: center;
+font-size: 14px;
+color: #4b5563;
+margin-bottom: 0;
+}
+@media (max-width: 600px) {
+body { padding: 12px; }
+header { flex-direction: column; align-items: flex-start; }
+}
+</style>
 </head>
 <body>
 <header>
-<img src="../slike/logo.png" alt="Taxi NS logo" width="100">
-<nav>
-<a href="../index.html">Početna</a> |
-<a href="o-nama.html">O nama</a> |
-<a href="usluge.html">Usluge</a> |
-<a href="galerija.html">Galerija</a> |
+<img src="../slike/logo.png" alt="Taxi NS logo Novi Sad" width="100">
+<nav aria-label="Glavna navigacija">
+<a href="../index.html">Početna</a>
+<a href="o-nama.html">O nama</a>
+<a href="usluge.html">Usluge</a>
+<a href="galerija.html">Galerija</a>
 <a href="kontakt.html">Kontakt</a>
 </nav>
 </header>
+
 <main>
-<h1>Galerija</h1>
-<p>Naše osoblje i naša vozila:</p>
-<img src="https://image2url.com/images/1757877727089-efdcb9a2-1551-4874-b7a3-ab7a91ee73a2.jpg" alt="Naše osoblje" width="400">
-<img src="https://image2url.com/images/1757877766314-8ef4104c-8493-4f0b-9d3c-b50aeeac78b4.webp" alt="Naša vozila" width="400">
+<h1>Galerija taxi vozila - Taxi NS Novi Sad</h1>
+<p>Naše osoblje i naša vozila za siguran taxi prevoz u Novom Sadu:</p>
+<img src="https://image2url.com/images/1757877727089-efdcb9a2-1551-4874-b7a3-ab7a91ee73a2.jpg" alt="Naše osoblje - Taxi NS Novi Sad" width="400">
+<img src="https://image2url.com/images/1757877766314-8ef4104c-8493-4f0b-9d3c-b50aeeac78b4.webp" alt="Naša taxi vozila u Novom Sadu" width="400">
 </main>
+
+<footer>
+<p>&copy; 2026 Jovan Jovanovic - Taxi NS</p>
+</footer>
 </body>
 </html>
+
